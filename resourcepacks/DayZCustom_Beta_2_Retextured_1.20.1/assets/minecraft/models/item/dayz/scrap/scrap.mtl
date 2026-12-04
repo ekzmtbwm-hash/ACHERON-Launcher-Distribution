@@ -1,0 +1,19 @@
+newmtl steel
+Kd 1 1 1
+map_Kd #steel
+
+newmtl dark
+Kd 1 1 1
+map_Kd #dark
+
+newmtl rust
+Kd 1 1 1
+map_Kd #rust
+
+newmtl rust_light
+Kd 1 1 1
+map_Kd #rust_light
+
+newmtl paint
+Kd 1 1 1
+map_Kd #paint

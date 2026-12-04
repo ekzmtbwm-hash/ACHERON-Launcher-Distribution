@@ -1,0 +1,15 @@
+newmtl gold
+Kd 1 1 1
+map_Kd #gold
+
+newmtl dark_gold
+Kd 1 1 1
+map_Kd #dark_gold
+
+newmtl enamel
+Kd 1 1 1
+map_Kd #enamel
+
+newmtl nameplate
+Kd 1 1 1
+map_Kd #nameplate

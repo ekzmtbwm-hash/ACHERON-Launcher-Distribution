@@ -1,0 +1,23 @@
+newmtl cream
+Kd 1 1 1
+map_Kd #cream
+
+newmtl biscuit
+Kd 1 1 1
+map_Kd #biscuit
+
+newmtl patty
+Kd 1 1 1
+map_Kd #patty
+
+newmtl tomato
+Kd 1 1 1
+map_Kd #tomato
+
+newmtl cheese
+Kd 1 1 1
+map_Kd #cheese
+
+newmtl lettuce
+Kd 1 1 1
+map_Kd #lettuce

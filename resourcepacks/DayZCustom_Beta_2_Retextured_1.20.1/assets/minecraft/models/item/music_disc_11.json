@@ -1,0 +1,149 @@
+{
+  "loader": "forge:obj",
+  "model": "minecraft:models/item/dayz/repair_kit_basic/repair_kit_basic.obj",
+  "flip_v": false,
+  "automatic_culling": false,
+  "shade_quads": true,
+  "gui_light": "front",
+  "textures": {
+    "olive": "minecraft:item/dayz/repair_kit_basic/olive",
+    "olive_edge": "minecraft:item/dayz/repair_kit_basic/olive_edge",
+    "webbing": "minecraft:item/dayz/repair_kit_basic/webbing",
+    "thread": "minecraft:item/dayz/repair_kit_basic/thread",
+    "black": "minecraft:item/dayz/repair_kit_basic/black",
+    "handle": "minecraft:item/dayz/repair_kit_basic/handle",
+    "darksteel": "minecraft:item/dayz/repair_kit_basic/darksteel",
+    "steel": "minecraft:item/dayz/repair_kit_basic/steel",
+    "chrome": "minecraft:item/dayz/repair_kit_basic/chrome",
+    "brass": "minecraft:item/dayz/repair_kit_basic/brass",
+    "cloth": "minecraft:item/dayz/repair_kit_basic/cloth",
+    "cloth_light": "minecraft:item/dayz/repair_kit_basic/cloth_light",
+    "cloth_shadow": "minecraft:item/dayz/repair_kit_basic/cloth_shadow",
+    "red": "minecraft:item/dayz/repair_kit_basic/red",
+    "redlight": "minecraft:item/dayz/repair_kit_basic/redlight",
+    "oil": "minecraft:item/dayz/repair_kit_basic/oil",
+    "oil_light": "minecraft:item/dayz/repair_kit_basic/oil_light",
+    "particle": "minecraft:item/dayz/repair_kit_basic/olive"
+  },
+  "display": {
+    "gui": {
+      "rotation": [
+        12,
+        -20,
+        -5
+      ],
+      "translation": [
+        0,
+        0,
+        0
+      ],
+      "scale": [
+        1.25,
+        1.25,
+        1.25
+      ]
+    },
+    "ground": {
+      "rotation": [
+        -90,
+        0,
+        0
+      ],
+      "translation": [
+        0,
+        2,
+        0
+      ],
+      "scale": [
+        0.48,
+        0.48,
+        0.48
+      ]
+    },
+    "fixed": {
+      "rotation": [
+        0,
+        180,
+        0
+      ],
+      "translation": [
+        0,
+        0,
+        0
+      ],
+      "scale": [
+        1,
+        1,
+        1
+      ]
+    },
+    "firstperson_righthand": {
+      "rotation": [
+        0,
+        -25,
+        0
+      ],
+      "translation": [
+        0,
+        2,
+        0
+      ],
+      "scale": [
+        0.65,
+        0.65,
+        0.65
+      ]
+    },
+    "thirdperson_righthand": {
+      "rotation": [
+        0,
+        0,
+        0
+      ],
+      "translation": [
+        0,
+        2,
+        0
+      ],
+      "scale": [
+        0.5,
+        0.5,
+        0.5
+      ]
+    },
+    "firstperson_lefthand": {
+      "rotation": [
+        0,
+        25,
+        0
+      ],
+      "translation": [
+        0,
+        2,
+        0
+      ],
+      "scale": [
+        0.65,
+        0.65,
+        0.65
+      ]
+    },
+    "thirdperson_lefthand": {
+      "rotation": [
+        0,
+        0,
+        0
+      ],
+      "translation": [
+        0,
+        2,
+        0
+      ],
+      "scale": [
+        0.5,
+        0.5,
+        0.5
+      ]
+    }
+  }
+}

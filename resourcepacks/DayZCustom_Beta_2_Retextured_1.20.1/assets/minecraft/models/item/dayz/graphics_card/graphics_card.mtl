@@ -1,0 +1,23 @@
+newmtl shroud
+Kd 1 1 1
+map_Kd #shroud
+
+newmtl fan
+Kd 1 1 1
+map_Kd #fan
+
+newmtl metal
+Kd 1 1 1
+map_Kd #metal
+
+newmtl pcb
+Kd 1 1 1
+map_Kd #pcb
+
+newmtl contacts
+Kd 1 1 1
+map_Kd #contacts
+
+newmtl brand
+Kd 1 1 1
+map_Kd #brand

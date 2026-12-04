@@ -1,0 +1,23 @@
+newmtl steel
+Kd 1 1 1
+map_Kd #steel
+
+newmtl brass
+Kd 1 1 1
+map_Kd #brass
+
+newmtl glass
+Kd 1 1 1
+map_Kd #glass
+
+newmtl blood
+Kd 1 1 1
+map_Kd #blood
+
+newmtl heart
+Kd 1 1 1
+map_Kd #heart
+
+newmtl clear_glass
+Kd 1 1 1
+map_Kd #clear_glass

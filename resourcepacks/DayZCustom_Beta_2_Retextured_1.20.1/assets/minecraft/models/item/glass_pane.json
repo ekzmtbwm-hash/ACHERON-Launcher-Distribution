@@ -1,0 +1,7 @@
+{
+  "parent": "minecraft:block/weston_extract/item_generated",
+  "textures": {
+    "layer0": "minecraft:block/glass"
+  },
+  "gui_light": "front"
+}

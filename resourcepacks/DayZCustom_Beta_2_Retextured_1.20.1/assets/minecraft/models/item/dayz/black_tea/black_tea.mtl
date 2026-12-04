@@ -1,0 +1,7 @@
+newmtl navy
+Kd 1 1 1
+map_Kd #navy
+
+newmtl tea_label
+Kd 1 1 1
+map_Kd #tea_label

@@ -1,0 +1,11 @@
+newmtl ivory
+Kd 1 1 1
+map_Kd #ivory
+
+newmtl wood
+Kd 1 1 1
+map_Kd #wood
+
+newmtl white
+Kd 1 1 1
+map_Kd #white

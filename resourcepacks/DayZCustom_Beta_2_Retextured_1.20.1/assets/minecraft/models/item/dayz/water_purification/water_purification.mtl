@@ -1,0 +1,11 @@
+newmtl plastic
+Kd 1 1 1
+map_Kd #plastic
+
+newmtl lid
+Kd 1 1 1
+map_Kd #lid
+
+newmtl label
+Kd 1 1 1
+map_Kd #label

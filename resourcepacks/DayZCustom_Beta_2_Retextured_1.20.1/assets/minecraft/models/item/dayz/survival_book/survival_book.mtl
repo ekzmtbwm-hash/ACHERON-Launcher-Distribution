@@ -1,0 +1,15 @@
+newmtl olive
+Kd 1 1 1
+map_Kd #olive
+
+newmtl leather
+Kd 1 1 1
+map_Kd #leather
+
+newmtl paper
+Kd 1 1 1
+map_Kd #paper
+
+newmtl cover
+Kd 1 1 1
+map_Kd #cover

@@ -1,0 +1,111 @@
+{
+  "parent": "minecraft:item/generated",
+  "textures": {
+    "layer0": "minecraft:item/diamond"
+  },
+  "gui_light": "front",
+  "overrides": [
+    {
+      "predicate": {
+        "custom_model_data": 501
+      },
+      "model": "minecraft:item/dayz/custom/501"
+    },
+    {
+      "predicate": {
+        "custom_model_data": 502
+      },
+      "model": "minecraft:item/dayz/custom/502"
+    },
+    {
+      "predicate": {
+        "custom_model_data": 503
+      },
+      "model": "minecraft:item/dayz/custom/503"
+    },
+    {
+      "predicate": {
+        "custom_model_data": 504
+      },
+      "model": "minecraft:item/dayz/custom/504"
+    },
+    {
+      "predicate": {
+        "custom_model_data": 505
+      },
+      "model": "minecraft:item/dayz/custom/505"
+    },
+    {
+      "predicate": {
+        "custom_model_data": 506
+      },
+      "model": "minecraft:item/dayz/custom/506"
+    },
+    {
+      "predicate": {
+        "custom_model_data": 507
+      },
+      "model": "minecraft:item/dayz/custom/507"
+    },
+    {
+      "predicate": {
+        "custom_model_data": 508
+      },
+      "model": "minecraft:item/dayz/custom/508"
+    },
+    {
+      "predicate": {
+        "custom_model_data": 509
+      },
+      "model": "minecraft:item/dayz/custom/509"
+    },
+    {
+      "predicate": {
+        "custom_model_data": 510
+      },
+      "model": "minecraft:item/dayz/custom/510"
+    },
+    {
+      "predicate": {
+        "custom_model_data": 511
+      },
+      "model": "minecraft:item/dayz/custom/511"
+    },
+    {
+      "predicate": {
+        "custom_model_data": 512
+      },
+      "model": "minecraft:item/dayz/custom/512"
+    },
+    {
+      "predicate": {
+        "custom_model_data": 513
+      },
+      "model": "minecraft:item/dayz/custom/513"
+    },
+    {
+      "predicate": {
+        "custom_model_data": 514
+      },
+      "model": "minecraft:item/dayz/custom/514"
+    },
+    {
+      "predicate": {
+        "custom_model_data": 515
+      },
+      "model": "minecraft:item/dayz/custom/515"
+    },
+    {
+      "predicate": {
+        "custom_model_data": 516
+      },
+      "model": "minecraft:item/dayz/custom/516"
+    },
+    {
+      "predicate": {
+        "custom_model_data": 517
+      },
+      "model": "minecraft:item/dayz/custom/vanilla_diamond"
+    }
+  ]
+}

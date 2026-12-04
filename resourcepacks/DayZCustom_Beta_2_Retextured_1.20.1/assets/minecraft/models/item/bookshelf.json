@@ -1,0 +1,4 @@
+{
+  "parent": "minecraft:block/bookshelf",
+  "gui_light": "front"
+}

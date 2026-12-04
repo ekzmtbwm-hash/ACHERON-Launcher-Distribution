@@ -1,0 +1,11 @@
+newmtl crust
+Kd 1 1 1
+map_Kd #crust
+
+newmtl meat
+Kd 1 1 1
+map_Kd #meat
+
+newmtl bone
+Kd 1 1 1
+map_Kd #bone

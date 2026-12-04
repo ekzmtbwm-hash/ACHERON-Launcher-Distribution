@@ -1,0 +1,11 @@
+newmtl paper
+Kd 1 1 1
+map_Kd #paper
+
+newmtl edge
+Kd 1 1 1
+map_Kd #edge
+
+newmtl document
+Kd 1 1 1
+map_Kd #document

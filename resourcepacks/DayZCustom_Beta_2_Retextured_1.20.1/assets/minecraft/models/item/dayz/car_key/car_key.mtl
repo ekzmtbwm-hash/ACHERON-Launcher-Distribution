@@ -1,0 +1,31 @@
+newmtl black
+Kd 1 1 1
+map_Kd #black
+
+newmtl edge
+Kd 1 1 1
+map_Kd #edge
+
+newmtl steel
+Kd 1 1 1
+map_Kd #steel
+
+newmtl red
+Kd 1 1 1
+map_Kd #red
+
+newmtl lock
+Kd 1 1 1
+map_Kd #lock
+
+newmtl unlock
+Kd 1 1 1
+map_Kd #unlock
+
+newmtl car
+Kd 1 1 1
+map_Kd #car
+
+newmtl groove
+Kd 1 1 1
+map_Kd #groove

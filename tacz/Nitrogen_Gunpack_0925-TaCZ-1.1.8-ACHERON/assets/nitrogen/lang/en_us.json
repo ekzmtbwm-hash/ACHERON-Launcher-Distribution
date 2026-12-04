@@ -1,0 +1,14 @@
+{
+    "pack.nitrogen.name": "Nitrogen Gun Pack",
+    "pack.nitrogen.desc": "A gun pack made by 0tt02580",
+    "nitrogen.gun.rsh_12.name": "Revolver Shturmovoy 12",
+    "nitrogen.gun.sr_2m.name": "SR-2M Veresk",
+    "nitrogen.gun.as_val.name": "AS-VaL special assault rifle",
+    "nitrogen.ammo.12.7x55.name": "§e12.7x55mm STs-130",
+    "nitrogen.ammo.9x21.name": "§a9x21mm Gyurza",
+    "nitrogen.ammo.9x39.name": "§e9x39mm Bullet",
+
+    "nitrogen.gun.rsh_12.desc": "It is absolutely deadly and portable, but be careful.",
+    "nitrogen.gun.as_val.desc": "Concealed and reliable, never miss out it on special missions.",
+    "nitrogen.gun.sr_2m.desc": "The high-speed firepower pours down, no one dares to approach your house with it."
+  }

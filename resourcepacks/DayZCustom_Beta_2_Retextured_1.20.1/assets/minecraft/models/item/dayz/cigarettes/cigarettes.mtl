@@ -1,0 +1,11 @@
+newmtl paper
+Kd 1 1 1
+map_Kd #paper
+
+newmtl red
+Kd 1 1 1
+map_Kd #red
+
+newmtl pack
+Kd 1 1 1
+map_Kd #pack

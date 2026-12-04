@@ -1,0 +1,7 @@
+{
+    "slot": "nitrogen:ammo/slot/9x21",
+    "shell": {
+      "model": "nitrogen:shell/9x21_shell",
+      "texture": "nitrogen:shell/9x21_shell"
+    }
+  }

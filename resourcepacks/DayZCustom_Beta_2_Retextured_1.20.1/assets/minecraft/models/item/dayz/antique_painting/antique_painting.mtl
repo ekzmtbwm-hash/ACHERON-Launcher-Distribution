@@ -1,0 +1,15 @@
+newmtl gold
+Kd 1 1 1
+map_Kd #gold
+
+newmtl wood
+Kd 1 1 1
+map_Kd #wood
+
+newmtl brass
+Kd 1 1 1
+map_Kd #brass
+
+newmtl landscape
+Kd 1 1 1
+map_Kd #landscape

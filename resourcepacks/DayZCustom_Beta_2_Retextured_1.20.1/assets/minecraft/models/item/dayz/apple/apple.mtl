@@ -1,0 +1,11 @@
+newmtl apple_red
+Kd 1 1 1
+map_Kd #apple_red
+
+newmtl leaf
+Kd 1 1 1
+map_Kd #leaf
+
+newmtl stem
+Kd 1 1 1
+map_Kd #stem

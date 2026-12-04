@@ -1,0 +1,137 @@
+{
+  "loader": "forge:obj",
+  "model": "minecraft:models/item/dayz/old_horse/old_horse.obj",
+  "flip_v": false,
+  "automatic_culling": false,
+  "shade_quads": true,
+  "gui_light": "front",
+  "textures": {
+    "bronze": "minecraft:item/dayz/old_horse/bronze",
+    "patina": "minecraft:item/dayz/old_horse/patina",
+    "worn": "minecraft:item/dayz/old_horse/worn",
+    "dark": "minecraft:item/dayz/old_horse/dark",
+    "base": "minecraft:item/dayz/old_horse/base",
+    "particle": "minecraft:item/dayz/old_horse/bronze"
+  },
+  "display": {
+    "gui": {
+      "rotation": [
+        -12,
+        -22,
+        -3
+      ],
+      "translation": [
+        0.29269,
+        0.34289,
+        0
+      ],
+      "scale": [
+        1.41921,
+        1.41921,
+        1.41921
+      ]
+    },
+    "ground": {
+      "rotation": [
+        0,
+        0,
+        0
+      ],
+      "translation": [
+        0,
+        3,
+        0
+      ],
+      "scale": [
+        0.6,
+        0.6,
+        0.6
+      ]
+    },
+    "fixed": {
+      "rotation": [
+        0,
+        180,
+        0
+      ],
+      "translation": [
+        0,
+        0,
+        0
+      ],
+      "scale": [
+        1,
+        1,
+        1
+      ]
+    },
+    "firstperson_righthand": {
+      "rotation": [
+        0,
+        -20,
+        0
+      ],
+      "translation": [
+        0,
+        2.5,
+        0
+      ],
+      "scale": [
+        0.75,
+        0.75,
+        0.75
+      ]
+    },
+    "thirdperson_righthand": {
+      "rotation": [
+        0,
+        0,
+        0
+      ],
+      "translation": [
+        0,
+        2,
+        0
+      ],
+      "scale": [
+        0.5,
+        0.5,
+        0.5
+      ]
+    },
+    "firstperson_lefthand": {
+      "rotation": [
+        0,
+        20,
+        0
+      ],
+      "translation": [
+        0,
+        2,
+        0
+      ],
+      "scale": [
+        0.75,
+        0.75,
+        0.75
+      ]
+    },
+    "thirdperson_lefthand": {
+      "rotation": [
+        0,
+        0,
+        0
+      ],
+      "translation": [
+        0,
+        2,
+        0
+      ],
+      "scale": [
+        0.5,
+        0.5,
+        0.5
+      ]
+    }
+  }
+}

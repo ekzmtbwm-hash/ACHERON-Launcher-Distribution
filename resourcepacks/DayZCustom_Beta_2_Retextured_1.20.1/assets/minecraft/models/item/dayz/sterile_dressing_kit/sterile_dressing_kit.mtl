@@ -1,0 +1,7 @@
+newmtl paper
+Kd 1 1 1
+map_Kd #paper
+
+newmtl front
+Kd 1 1 1
+map_Kd #front

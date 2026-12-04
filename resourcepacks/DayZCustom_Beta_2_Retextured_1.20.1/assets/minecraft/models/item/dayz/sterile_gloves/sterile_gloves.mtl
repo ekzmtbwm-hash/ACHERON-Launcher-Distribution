@@ -1,0 +1,11 @@
+newmtl aqua
+Kd 1 1 1
+map_Kd #aqua
+
+newmtl latex
+Kd 1 1 1
+map_Kd #latex
+
+newmtl gloves_label
+Kd 1 1 1
+map_Kd #gloves_label

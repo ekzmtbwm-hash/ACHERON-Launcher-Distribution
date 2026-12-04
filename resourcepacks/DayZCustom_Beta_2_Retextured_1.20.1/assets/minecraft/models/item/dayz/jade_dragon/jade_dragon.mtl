@@ -1,0 +1,11 @@
+newmtl dark
+Kd 1 1 1
+map_Kd #dark
+
+newmtl jade
+Kd 1 1 1
+map_Kd #jade
+
+newmtl jade_light
+Kd 1 1 1
+map_Kd #jade_light

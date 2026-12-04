@@ -1,0 +1,11 @@
+newmtl olive
+Kd 1 1 1
+map_Kd #olive
+
+newmtl leather
+Kd 1 1 1
+map_Kd #leather
+
+newmtl dark
+Kd 1 1 1
+map_Kd #dark

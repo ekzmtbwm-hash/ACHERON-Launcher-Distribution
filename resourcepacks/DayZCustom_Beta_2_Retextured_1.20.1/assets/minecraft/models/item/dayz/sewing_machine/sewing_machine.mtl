@@ -1,0 +1,23 @@
+newmtl paint
+Kd 1 1 1
+map_Kd #paint
+
+newmtl edge
+Kd 1 1 1
+map_Kd #edge
+
+newmtl iron
+Kd 1 1 1
+map_Kd #iron
+
+newmtl steel
+Kd 1 1 1
+map_Kd #steel
+
+newmtl thread
+Kd 1 1 1
+map_Kd #thread
+
+newmtl wood
+Kd 1 1 1
+map_Kd #wood

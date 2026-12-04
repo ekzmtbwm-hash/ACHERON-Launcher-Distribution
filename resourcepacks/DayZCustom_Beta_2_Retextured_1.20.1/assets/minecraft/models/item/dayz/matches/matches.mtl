@@ -1,0 +1,15 @@
+newmtl paper
+Kd 1 1 1
+map_Kd #paper
+
+newmtl rust
+Kd 1 1 1
+map_Kd #rust
+
+newmtl red
+Kd 1 1 1
+map_Kd #red
+
+newmtl matches
+Kd 1 1 1
+map_Kd #matches

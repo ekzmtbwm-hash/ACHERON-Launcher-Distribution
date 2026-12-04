@@ -1,0 +1,137 @@
+{
+  "loader": "forge:obj",
+  "model": "minecraft:models/item/dayz/damaged_laptop/damaged_laptop.obj",
+  "flip_v": false,
+  "automatic_culling": false,
+  "shade_quads": true,
+  "gui_light": "front",
+  "textures": {
+    "case": "minecraft:item/dayz/damaged_laptop/case",
+    "black": "minecraft:item/dayz/damaged_laptop/black",
+    "metal": "minecraft:item/dayz/damaged_laptop/metal",
+    "keyboard": "minecraft:item/dayz/damaged_laptop/keyboard",
+    "screen": "minecraft:item/dayz/damaged_laptop/screen",
+    "particle": "minecraft:item/dayz/damaged_laptop/case"
+  },
+  "display": {
+    "gui": {
+      "rotation": [
+        18,
+        -25,
+        -4
+      ],
+      "translation": [
+        0,
+        -2,
+        0
+      ],
+      "scale": [
+        1.1,
+        1.1,
+        1.1
+      ]
+    },
+    "ground": {
+      "rotation": [
+        -90,
+        0,
+        0
+      ],
+      "translation": [
+        0,
+        2,
+        0
+      ],
+      "scale": [
+        0.5,
+        0.5,
+        0.5
+      ]
+    },
+    "fixed": {
+      "rotation": [
+        0,
+        180,
+        0
+      ],
+      "translation": [
+        0,
+        0,
+        0
+      ],
+      "scale": [
+        1,
+        1,
+        1
+      ]
+    },
+    "firstperson_righthand": {
+      "rotation": [
+        0,
+        -25,
+        0
+      ],
+      "translation": [
+        0,
+        2,
+        0
+      ],
+      "scale": [
+        0.65,
+        0.65,
+        0.65
+      ]
+    },
+    "thirdperson_righthand": {
+      "rotation": [
+        0,
+        0,
+        0
+      ],
+      "translation": [
+        0,
+        2,
+        0
+      ],
+      "scale": [
+        0.5,
+        0.5,
+        0.5
+      ]
+    },
+    "firstperson_lefthand": {
+      "rotation": [
+        0,
+        25,
+        0
+      ],
+      "translation": [
+        0,
+        2,
+        0
+      ],
+      "scale": [
+        0.65,
+        0.65,
+        0.65
+      ]
+    },
+    "thirdperson_lefthand": {
+      "rotation": [
+        0,
+        0,
+        0
+      ],
+      "translation": [
+        0,
+        2,
+        0
+      ],
+      "scale": [
+        0.5,
+        0.5,
+        0.5
+      ]
+    }
+  }
+}

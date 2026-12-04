@@ -1,0 +1,23 @@
+newmtl red
+Kd 1 1 1
+map_Kd #red
+
+newmtl dark
+Kd 1 1 1
+map_Kd #dark
+
+newmtl steel
+Kd 1 1 1
+map_Kd #steel
+
+newmtl silver
+Kd 1 1 1
+map_Kd #silver
+
+newmtl black
+Kd 1 1 1
+map_Kd #black
+
+newmtl orion
+Kd 1 1 1
+map_Kd #orion

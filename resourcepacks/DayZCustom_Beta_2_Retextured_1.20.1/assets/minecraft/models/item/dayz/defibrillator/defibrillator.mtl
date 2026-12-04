@@ -1,0 +1,23 @@
+newmtl dark
+Kd 1 1 1
+map_Kd #dark
+
+newmtl steel
+Kd 1 1 1
+map_Kd #steel
+
+newmtl case_red
+Kd 1 1 1
+map_Kd #case_red
+
+newmtl rim
+Kd 1 1 1
+map_Kd #rim
+
+newmtl aed_face
+Kd 1 1 1
+map_Kd #aed_face
+
+newmtl aed_switch
+Kd 1 1 1
+map_Kd #aed_switch

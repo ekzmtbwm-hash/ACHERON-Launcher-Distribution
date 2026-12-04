@@ -1,0 +1,15 @@
+newmtl olive
+Kd 1 1 1
+map_Kd #olive
+
+newmtl edge
+Kd 1 1 1
+map_Kd #edge
+
+newmtl strap
+Kd 1 1 1
+map_Kd #strap
+
+newmtl label
+Kd 1 1 1
+map_Kd #label

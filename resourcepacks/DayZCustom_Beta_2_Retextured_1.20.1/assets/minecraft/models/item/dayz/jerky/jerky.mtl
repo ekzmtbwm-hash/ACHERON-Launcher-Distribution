@@ -1,0 +1,11 @@
+newmtl wrapper_red
+Kd 1 1 1
+map_Kd #wrapper_red
+
+newmtl meat
+Kd 1 1 1
+map_Kd #meat
+
+newmtl jerky_label
+Kd 1 1 1
+map_Kd #jerky_label

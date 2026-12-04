@@ -1,0 +1,7 @@
+{
+    "name": "nitrogen.ammo.12.7x55.name",
+    // 指定我们在上文中创建的效果文件
+    "display": "nitrogen:127x55_display",
+    // 弹药的最大堆叠数量
+    "stack_size": 24
+  }

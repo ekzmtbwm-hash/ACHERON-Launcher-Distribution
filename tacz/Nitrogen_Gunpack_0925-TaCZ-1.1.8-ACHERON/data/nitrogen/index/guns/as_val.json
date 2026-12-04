@@ -1,0 +1,9 @@
+{
+    "name": "nitrogen.gun.as_val.name",
+    "display": "nitrogen:as_val_display",
+    "data": "nitrogen:as_val_data",
+    "type": "rifle",
+    "item_type": "modern_kinetic",
+    "sort": 8,
+    "tooltip": "nitrogen.gun.as_val.desc"
+}

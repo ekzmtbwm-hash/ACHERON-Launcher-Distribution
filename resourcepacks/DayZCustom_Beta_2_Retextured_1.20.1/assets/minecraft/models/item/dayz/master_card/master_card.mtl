@@ -1,0 +1,15 @@
+newmtl gold
+Kd 1 1 1
+map_Kd #gold
+
+newmtl dark
+Kd 1 1 1
+map_Kd #dark
+
+newmtl brass
+Kd 1 1 1
+map_Kd #brass
+
+newmtl master_card
+Kd 1 1 1
+map_Kd #master_card

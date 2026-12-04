@@ -1,0 +1,15 @@
+newmtl black
+Kd 1 1 1
+map_Kd #black
+
+newmtl gold
+Kd 1 1 1
+map_Kd #gold
+
+newmtl pcb
+Kd 1 1 1
+map_Kd #pcb
+
+newmtl board
+Kd 1 1 1
+map_Kd #board

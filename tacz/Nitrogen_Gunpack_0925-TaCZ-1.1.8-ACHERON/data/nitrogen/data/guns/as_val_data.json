@@ -1,0 +1,148 @@
+{
+  "ammo": "tacz:46x30",
+  "ammo_amount": 20,
+  "extended_mag_ammo_amount": [
+    30,
+    40,
+    50
+  ],
+  "bolt": "closed_bolt",
+  "rpm": 800,
+  "bullet": {
+    "life": 0.7,
+    "bullet_amount": 1,
+    "damage": 8.2,
+    "tracer_count_interval": 0,
+    "extra_damage": {
+      "armor_ignore": 0.5,
+      "head_shot_multiplier": 1.25,
+      "damage_adjust": [
+        {
+          "distance": 25,
+          "damage": 8.2
+        },
+        {
+          "distance": 45,
+          "damage": 7.8
+        },
+        {
+          "distance": 70,
+          "damage": 7
+        },
+        {
+          "distance": "infinite",
+          "damage": 6.5
+        }
+      ]
+    },
+    "speed": 190,
+    "gravity": 0.018,
+    "knockback": 0,
+    "friction": 0.012,
+    "ignite": false,
+    "pierce": 1
+  },
+  "reload": {
+    "type": "magazine",
+    "feed": {
+      "empty": 2,
+      "tactical": 1.23
+    },
+    "cooldown": {
+      "empty": 2.53,
+      "tactical": 1.87
+    }
+  },
+  "draw_time": 0.35,
+  "put_away_time": 0.4,
+  "aim_time": 0.2,
+  "sprint_time": 0.2,
+  "weight": 2.5,
+  "movement_speed": {
+    "base": 0.0,
+    "aim": -0.2,
+    "reload": -0.15
+  },
+  "fire_mode": [
+    "auto",
+    "semi"
+  ],
+  "recoil": {
+    "pitch": [
+      {
+        "time": 0,
+        "value": [
+          1,
+          1
+        ]
+      },
+      {
+        "time": 0.3,
+        "value": [
+          0.9,
+          0.9
+        ]
+      },
+      {
+        "time": 0.5,
+        "value": [
+          -0.2,
+          -0.2
+        ]
+      },
+      {
+        "time": 0.65,
+        "value": [
+          0,
+          0
+        ]
+      }
+    ],
+    "yaw": [
+      {
+        "time": 0,
+        "value": [
+          -0.35,
+          0.35
+        ]
+      },
+      {
+        "time": 0.25,
+        "value": [
+          -0.35,
+          0.35
+        ]
+      },
+      {
+        "time": 0.4,
+        "value": [
+          0,
+          0
+        ]
+      }
+    ]
+  },
+  "hurt_bob_tweak_multiplier": 0.05,
+  "inaccuracy": {
+    "stand": 7.2,
+    "move": 8.6,
+    "sneak": 6.2,
+    "lie": 3.5,
+    "aim": 0.175
+  },
+  "allow_attachment_types": [
+    "scope",
+    "extended_mag"
+  ],
+  "exclusive_attachments": {
+    "tacz:scope_standard_8x": {
+      "weight": 2.0,
+      "ads_addend": 0.04,
+      "inaccuracy_addend": -0.4,
+      "recoil_modifier": {
+        "pitch": -0.2,
+        "yaw": -0.1
+      }
+    }
+  }
+}

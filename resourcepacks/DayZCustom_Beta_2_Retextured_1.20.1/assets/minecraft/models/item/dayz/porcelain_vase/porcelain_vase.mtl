@@ -1,0 +1,11 @@
+newmtl dark
+Kd 1 1 1
+map_Kd #dark
+
+newmtl ivory
+Kd 1 1 1
+map_Kd #ivory
+
+newmtl porcelain_pattern
+Kd 1 1 1
+map_Kd #porcelain_pattern

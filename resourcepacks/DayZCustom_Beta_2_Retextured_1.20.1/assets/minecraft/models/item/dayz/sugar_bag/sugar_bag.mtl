@@ -1,0 +1,11 @@
+newmtl ivory
+Kd 1 1 1
+map_Kd #ivory
+
+newmtl white
+Kd 1 1 1
+map_Kd #white
+
+newmtl sugar_label
+Kd 1 1 1
+map_Kd #sugar_label

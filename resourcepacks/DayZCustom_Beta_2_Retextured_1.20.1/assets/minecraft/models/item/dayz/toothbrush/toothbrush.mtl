@@ -1,0 +1,7 @@
+newmtl blue
+Kd 1 1 1
+map_Kd #blue
+
+newmtl ivory
+Kd 1 1 1
+map_Kd #ivory

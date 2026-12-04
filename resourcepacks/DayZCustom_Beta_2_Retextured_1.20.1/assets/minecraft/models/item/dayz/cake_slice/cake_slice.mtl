@@ -1,0 +1,15 @@
+newmtl apple_red
+Kd 1 1 1
+map_Kd #apple_red
+
+newmtl cream
+Kd 1 1 1
+map_Kd #cream
+
+newmtl choc_light
+Kd 1 1 1
+map_Kd #choc_light
+
+newmtl white_icing
+Kd 1 1 1
+map_Kd #white_icing

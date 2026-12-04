@@ -1,0 +1,15 @@
+newmtl red
+Kd 1 1 1
+map_Kd #red
+
+newmtl dark
+Kd 1 1 1
+map_Kd #dark
+
+newmtl ivory
+Kd 1 1 1
+map_Kd #ivory
+
+newmtl white
+Kd 1 1 1
+map_Kd #white

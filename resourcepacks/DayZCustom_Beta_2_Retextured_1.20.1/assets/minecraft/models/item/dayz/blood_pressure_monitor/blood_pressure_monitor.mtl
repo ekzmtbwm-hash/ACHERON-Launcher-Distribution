@@ -1,0 +1,19 @@
+newmtl blue
+Kd 1 1 1
+map_Kd #blue
+
+newmtl dark
+Kd 1 1 1
+map_Kd #dark
+
+newmtl white
+Kd 1 1 1
+map_Kd #white
+
+newmtl cuff
+Kd 1 1 1
+map_Kd #cuff
+
+newmtl bp_lcd
+Kd 1 1 1
+map_Kd #bp_lcd

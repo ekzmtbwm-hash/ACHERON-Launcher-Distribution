@@ -1,0 +1,173 @@
+{
+  "loader": "forge:composite",
+  "gui_light": "front",
+  "ambientocclusion": false,
+  "textures": {
+    "ampoule": "minecraft:item/dayz/acheron_vaccine/ampoule",
+    "glass": "minecraft:item/dayz/acheron_vaccine/glass",
+    "liquid": "minecraft:item/dayz/acheron_vaccine/liquid",
+    "surface": "minecraft:item/dayz/acheron_vaccine/surface",
+    "particle": "minecraft:item/dayz/acheron_vaccine/ampoule"
+  },
+  "display": {
+    "gui": {
+      "rotation": [
+        0,
+        0,
+        0
+      ],
+      "translation": [
+        0,
+        0,
+        0
+      ],
+      "scale": [
+        1.03,
+        1.03,
+        1.03
+      ]
+    },
+    "ground": {
+      "rotation": [
+        -90,
+        0,
+        0
+      ],
+      "translation": [
+        0,
+        2,
+        0
+      ],
+      "scale": [
+        0.5,
+        0.5,
+        0.5
+      ]
+    },
+    "fixed": {
+      "rotation": [
+        0,
+        180,
+        0
+      ],
+      "translation": [
+        0,
+        0,
+        0
+      ],
+      "scale": [
+        1,
+        1,
+        1
+      ]
+    },
+    "firstperson_righthand": {
+      "rotation": [
+        0,
+        -25,
+        0
+      ],
+      "translation": [
+        0,
+        2,
+        0
+      ],
+      "scale": [
+        0.65,
+        0.65,
+        0.65
+      ]
+    },
+    "thirdperson_righthand": {
+      "rotation": [
+        0,
+        0,
+        0
+      ],
+      "translation": [
+        0,
+        2,
+        0
+      ],
+      "scale": [
+        0.5,
+        0.5,
+        0.5
+      ]
+    },
+    "firstperson_lefthand": {
+      "rotation": [
+        0,
+        25,
+        0
+      ],
+      "translation": [
+        0,
+        2,
+        0
+      ],
+      "scale": [
+        0.65,
+        0.65,
+        0.65
+      ]
+    },
+    "thirdperson_lefthand": {
+      "rotation": [
+        0,
+        0,
+        0
+      ],
+      "translation": [
+        0,
+        2,
+        0
+      ],
+      "scale": [
+        0.5,
+        0.5,
+        0.5
+      ]
+    }
+  },
+  "children": {
+    "contents": {
+      "loader": "forge:obj",
+      "model": "minecraft:models/item/dayz/acheron_vaccine/contents.obj",
+      "flip_v": false,
+      "automatic_culling": false,
+      "shade_quads": true,
+      "emissive_ambient": true,
+      "gui_light": "front",
+      "render_type": "minecraft:cutout",
+      "textures": {
+        "ampoule": "minecraft:item/dayz/acheron_vaccine/ampoule",
+        "glass": "minecraft:item/dayz/acheron_vaccine/glass",
+        "liquid": "minecraft:item/dayz/acheron_vaccine/liquid",
+        "surface": "minecraft:item/dayz/acheron_vaccine/surface",
+        "particle": "minecraft:item/dayz/acheron_vaccine/ampoule"
+      }
+    },
+    "glass": {
+      "loader": "forge:obj",
+      "model": "minecraft:models/item/dayz/acheron_vaccine/glass.obj",
+      "flip_v": false,
+      "automatic_culling": false,
+      "shade_quads": true,
+      "emissive_ambient": true,
+      "gui_light": "front",
+      "render_type": "minecraft:translucent",
+      "textures": {
+        "ampoule": "minecraft:item/dayz/acheron_vaccine/ampoule",
+        "glass": "minecraft:item/dayz/acheron_vaccine/glass",
+        "liquid": "minecraft:item/dayz/acheron_vaccine/liquid",
+        "surface": "minecraft:item/dayz/acheron_vaccine/surface",
+        "particle": "minecraft:item/dayz/acheron_vaccine/ampoule"
+      }
+    }
+  },
+  "item_render_order": [
+    "contents",
+    "glass"
+  ]
+}

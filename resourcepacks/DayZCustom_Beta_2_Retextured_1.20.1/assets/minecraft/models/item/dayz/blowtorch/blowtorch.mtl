@@ -1,0 +1,11 @@
+newmtl blue
+Kd 1 1 1
+map_Kd #blue
+
+newmtl dark
+Kd 1 1 1
+map_Kd #dark
+
+newmtl brass
+Kd 1 1 1
+map_Kd #brass

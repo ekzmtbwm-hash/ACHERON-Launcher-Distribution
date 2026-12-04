@@ -1,0 +1,75 @@
+newmtl olive
+Kd 1 1 1
+map_Kd #olive
+
+newmtl webbing
+Kd 1 1 1
+map_Kd #webbing
+
+newmtl thread
+Kd 1 1 1
+map_Kd #thread
+
+newmtl black
+Kd 1 1 1
+map_Kd #black
+
+newmtl handle
+Kd 1 1 1
+map_Kd #handle
+
+newmtl foam
+Kd 1 1 1
+map_Kd #foam
+
+newmtl darksteel
+Kd 1 1 1
+map_Kd #darksteel
+
+newmtl steel
+Kd 1 1 1
+map_Kd #steel
+
+newmtl chrome
+Kd 1 1 1
+map_Kd #chrome
+
+newmtl brass
+Kd 1 1 1
+map_Kd #brass
+
+newmtl cloth
+Kd 1 1 1
+map_Kd #cloth
+
+newmtl cloth_light
+Kd 1 1 1
+map_Kd #cloth_light
+
+newmtl cloth_shadow
+Kd 1 1 1
+map_Kd #cloth_shadow
+
+newmtl wood
+Kd 1 1 1
+map_Kd #wood
+
+newmtl red
+Kd 1 1 1
+map_Kd #red
+
+newmtl redlight
+Kd 1 1 1
+map_Kd #redlight
+
+newmtl oil
+Kd 1 1 1
+map_Kd #oil
+
+newmtl latch_olive
+Kd 1 1 1
+map_Kd #latch_olive
+
+newmtl rim_steel
+Kd 1 1 1
+map_Kd #rim_steel

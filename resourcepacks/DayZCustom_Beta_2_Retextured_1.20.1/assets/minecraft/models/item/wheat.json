@@ -1,0 +1,143 @@
+{
+  "loader": "forge:obj",
+  "model": "minecraft:models/item/dayz/vehicle_repair_kit/vehicle_repair_kit.obj",
+  "flip_v": false,
+  "automatic_culling": false,
+  "shade_quads": true,
+  "gui_light": "front",
+  "textures": {
+    "front": "minecraft:item/dayz/vehicle_repair_kit/front",
+    "body": "minecraft:item/dayz/vehicle_repair_kit/body",
+    "lid": "minecraft:item/dayz/vehicle_repair_kit/lid",
+    "dark": "minecraft:item/dayz/vehicle_repair_kit/dark",
+    "metal": "minecraft:item/dayz/vehicle_repair_kit/metal",
+    "worn": "minecraft:item/dayz/vehicle_repair_kit/worn",
+    "grip": "minecraft:item/dayz/vehicle_repair_kit/grip",
+    "lid_band": "minecraft:item/dayz/vehicle_repair_kit/lid_band",
+    "lid_end": "minecraft:item/dayz/vehicle_repair_kit/lid_end",
+    "base_trim": "minecraft:item/dayz/vehicle_repair_kit/base_trim",
+    "back": "minecraft:item/dayz/vehicle_repair_kit/back",
+    "particle": "minecraft:item/dayz/vehicle_repair_kit/front"
+  },
+  "display": {
+    "gui": {
+      "rotation": [
+        14,
+        22,
+        0
+      ],
+      "translation": [
+        0,
+        0,
+        0
+      ],
+      "scale": [
+        1,
+        1,
+        1
+      ]
+    },
+    "ground": {
+      "rotation": [
+        -90,
+        0,
+        0
+      ],
+      "translation": [
+        0,
+        2,
+        0
+      ],
+      "scale": [
+        0.5,
+        0.5,
+        0.5
+      ]
+    },
+    "fixed": {
+      "rotation": [
+        0,
+        180,
+        0
+      ],
+      "translation": [
+        0,
+        0,
+        0
+      ],
+      "scale": [
+        1,
+        1,
+        1
+      ]
+    },
+    "firstperson_righthand": {
+      "rotation": [
+        0,
+        -25,
+        0
+      ],
+      "translation": [
+        0,
+        2,
+        0
+      ],
+      "scale": [
+        0.65,
+        0.65,
+        0.65
+      ]
+    },
+    "thirdperson_righthand": {
+      "rotation": [
+        0,
+        0,
+        0
+      ],
+      "translation": [
+        0,
+        2,
+        0
+      ],
+      "scale": [
+        0.5,
+        0.5,
+        0.5
+      ]
+    },
+    "firstperson_lefthand": {
+      "rotation": [
+        0,
+        25,
+        0
+      ],
+      "translation": [
+        0,
+        2,
+        0
+      ],
+      "scale": [
+        0.65,
+        0.65,
+        0.65
+      ]
+    },
+    "thirdperson_lefthand": {
+      "rotation": [
+        0,
+        0,
+        0
+      ],
+      "translation": [
+        0,
+        2,
+        0
+      ],
+      "scale": [
+        0.5,
+        0.5,
+        0.5
+      ]
+    }
+  }
+}

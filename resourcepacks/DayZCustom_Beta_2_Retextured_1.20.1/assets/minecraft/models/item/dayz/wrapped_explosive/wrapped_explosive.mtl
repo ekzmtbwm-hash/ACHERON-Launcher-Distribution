@@ -1,0 +1,19 @@
+newmtl front
+Kd 1 1 1
+map_Kd #front
+
+newmtl paper
+Kd 1 1 1
+map_Kd #paper
+
+newmtl top
+Kd 1 1 1
+map_Kd #top
+
+newmtl fold
+Kd 1 1 1
+map_Kd #fold
+
+newmtl core
+Kd 1 1 1
+map_Kd #core

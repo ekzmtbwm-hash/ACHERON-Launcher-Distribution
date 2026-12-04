@@ -1,0 +1,6 @@
+{
+  "parent": "minecraft:block/weston_extract/block_cube_all",
+  "textures": {
+    "all": "minecraft:block/glowstone"
+  }
+}

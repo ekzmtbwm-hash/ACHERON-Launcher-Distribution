@@ -1,0 +1,136 @@
+{
+  "loader": "forge:obj",
+  "model": "minecraft:models/item/dayz/chocolate_bar/chocolate_bar.obj",
+  "flip_v": false,
+  "automatic_culling": false,
+  "shade_quads": true,
+  "gui_light": "front",
+  "textures": {
+    "choc": "minecraft:item/dayz/chocolate_bar/choc",
+    "crumb": "minecraft:item/dayz/chocolate_bar/crumb",
+    "wrapper_red": "minecraft:item/dayz/chocolate_bar/wrapper_red",
+    "bar_label": "minecraft:item/dayz/chocolate_bar/bar_label",
+    "particle": "minecraft:item/dayz/invisible_food_particle"
+  },
+  "display": {
+    "gui": {
+      "rotation": [
+        20,
+        -20,
+        -58
+      ],
+      "translation": [
+        0.02281,
+        -0.0,
+        0
+      ],
+      "scale": [
+        1.31223,
+        1.31223,
+        1.31223
+      ]
+    },
+    "ground": {
+      "rotation": [
+        -90,
+        0,
+        0
+      ],
+      "translation": [
+        0,
+        2,
+        0
+      ],
+      "scale": [
+        1.0,
+        1.0,
+        1.0
+      ]
+    },
+    "fixed": {
+      "rotation": [
+        0,
+        180,
+        0
+      ],
+      "translation": [
+        0,
+        0,
+        0
+      ],
+      "scale": [
+        1,
+        1,
+        1
+      ]
+    },
+    "firstperson_righthand": {
+      "rotation": [
+        0,
+        -25,
+        0
+      ],
+      "translation": [
+        0,
+        2,
+        0
+      ],
+      "scale": [
+        0.65,
+        0.65,
+        0.65
+      ]
+    },
+    "thirdperson_righthand": {
+      "rotation": [
+        0,
+        0,
+        0
+      ],
+      "translation": [
+        0,
+        2,
+        0
+      ],
+      "scale": [
+        1.0,
+        1.0,
+        1.0
+      ]
+    },
+    "firstperson_lefthand": {
+      "rotation": [
+        0,
+        25,
+        0
+      ],
+      "translation": [
+        0,
+        2,
+        0
+      ],
+      "scale": [
+        0.65,
+        0.65,
+        0.65
+      ]
+    },
+    "thirdperson_lefthand": {
+      "rotation": [
+        0,
+        0,
+        0
+      ],
+      "translation": [
+        0,
+        2,
+        0
+      ],
+      "scale": [
+        1.0,
+        1.0,
+        1.0
+      ]
+    }
+  }
+}

@@ -1,0 +1,4 @@
+{
+  "parent": "minecraft:block/weston_extract/block_glass",
+  "gui_light": "front"
+}

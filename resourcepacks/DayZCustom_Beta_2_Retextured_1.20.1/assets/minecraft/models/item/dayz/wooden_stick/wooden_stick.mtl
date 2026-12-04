@@ -1,0 +1,7 @@
+newmtl wood
+Kd 1 1 1
+map_Kd #wood
+
+newmtl wood_light
+Kd 1 1 1
+map_Kd #wood_light

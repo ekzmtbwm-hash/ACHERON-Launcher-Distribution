@@ -1,0 +1,19 @@
+newmtl gold
+Kd 1 1 1
+map_Kd #gold
+
+newmtl dark
+Kd 1 1 1
+map_Kd #dark
+
+newmtl steel
+Kd 1 1 1
+map_Kd #steel
+
+newmtl brass
+Kd 1 1 1
+map_Kd #brass
+
+newmtl pcb
+Kd 1 1 1
+map_Kd #pcb

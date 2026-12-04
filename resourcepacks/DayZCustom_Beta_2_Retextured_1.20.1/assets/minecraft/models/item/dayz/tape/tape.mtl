@@ -1,0 +1,19 @@
+newmtl rim
+Kd 1 1 1
+d 1
+map_Kd #rim
+
+newmtl steel
+Kd 1 1 1
+d 1
+map_Kd #steel
+
+newmtl paper
+Kd 1 1 1
+d 1
+map_Kd #paper
+
+newmtl edge
+Kd 1 1 1
+d 1
+map_Kd #edge

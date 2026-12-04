@@ -1,0 +1,19 @@
+newmtl apple_red
+Kd 1 1 1
+map_Kd #apple_red
+
+newmtl banana
+Kd 1 1 1
+map_Kd #banana
+
+newmtl biscuit
+Kd 1 1 1
+map_Kd #biscuit
+
+newmtl pink_icing
+Kd 1 1 1
+map_Kd #pink_icing
+
+newmtl white_icing
+Kd 1 1 1
+map_Kd #white_icing

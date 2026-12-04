@@ -1,0 +1,11 @@
+newmtl bottle
+Kd 1 1 1
+map_Kd #bottle
+
+newmtl cap
+Kd 1 1 1
+map_Kd #cap
+
+newmtl vitamin_label
+Kd 1 1 1
+map_Kd #vitamin_label

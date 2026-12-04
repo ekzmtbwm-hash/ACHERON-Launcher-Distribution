@@ -1,0 +1,7 @@
+newmtl pet
+Kd 1 1 1
+map_Kd #pet
+
+newmtl bottle_cap
+Kd 1 1 1
+map_Kd #bottle_cap

@@ -1,0 +1,11 @@
+newmtl choc
+Kd 1 1 1
+map_Kd #choc
+
+newmtl choc_light
+Kd 1 1 1
+map_Kd #choc_light
+
+newmtl biscuit
+Kd 1 1 1
+map_Kd #biscuit

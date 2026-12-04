@@ -1,0 +1,137 @@
+{
+  "loader": "forge:obj",
+  "model": "minecraft:models/item/dayz/scrap/scrap.obj",
+  "flip_v": false,
+  "automatic_culling": false,
+  "shade_quads": true,
+  "gui_light": "front",
+  "textures": {
+    "steel": "minecraft:item/dayz/scrap/steel",
+    "dark": "minecraft:item/dayz/scrap/dark",
+    "rust": "minecraft:item/dayz/scrap/rust",
+    "rust_light": "minecraft:item/dayz/scrap/rust_light",
+    "paint": "minecraft:item/dayz/scrap/paint",
+    "particle": "minecraft:item/dayz/scrap/steel"
+  },
+  "display": {
+    "gui": {
+      "rotation": [
+        -24,
+        -24,
+        -8
+      ],
+      "translation": [
+        0.27565,
+        -0.63507,
+        0
+      ],
+      "scale": [
+        1.32465,
+        1.32465,
+        1.32465
+      ]
+    },
+    "ground": {
+      "rotation": [
+        -90,
+        0,
+        0
+      ],
+      "translation": [
+        0,
+        2,
+        0
+      ],
+      "scale": [
+        0.55,
+        0.55,
+        0.55
+      ]
+    },
+    "fixed": {
+      "rotation": [
+        0,
+        180,
+        0
+      ],
+      "translation": [
+        0,
+        0,
+        0
+      ],
+      "scale": [
+        1,
+        1,
+        1
+      ]
+    },
+    "firstperson_righthand": {
+      "rotation": [
+        0,
+        -30,
+        0
+      ],
+      "translation": [
+        0,
+        2,
+        0
+      ],
+      "scale": [
+        0.75,
+        0.75,
+        0.75
+      ]
+    },
+    "thirdperson_righthand": {
+      "rotation": [
+        0,
+        0,
+        0
+      ],
+      "translation": [
+        0,
+        2,
+        0
+      ],
+      "scale": [
+        0.5,
+        0.5,
+        0.5
+      ]
+    },
+    "firstperson_lefthand": {
+      "rotation": [
+        0,
+        30,
+        0
+      ],
+      "translation": [
+        0,
+        2,
+        0
+      ],
+      "scale": [
+        0.75,
+        0.75,
+        0.75
+      ]
+    },
+    "thirdperson_lefthand": {
+      "rotation": [
+        0,
+        0,
+        0
+      ],
+      "translation": [
+        0,
+        2,
+        0
+      ],
+      "scale": [
+        0.5,
+        0.5,
+        0.5
+      ]
+    }
+  }
+}

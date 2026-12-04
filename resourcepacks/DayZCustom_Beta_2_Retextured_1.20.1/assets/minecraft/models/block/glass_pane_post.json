@@ -1,0 +1,7 @@
+{
+  "parent": "minecraft:block/weston_extract/block_template_glass_pane_post",
+  "textures": {
+    "edge": "minecraft:block/glass_pane_top",
+    "pane": "minecraft:block/glass"
+  }
+}

@@ -1,0 +1,19 @@
+newmtl choc
+Kd 1 1 1
+map_Kd #choc
+
+newmtl choc_light
+Kd 1 1 1
+map_Kd #choc_light
+
+newmtl wrapper_red
+Kd 1 1 1
+map_Kd #wrapper_red
+
+newmtl foil
+Kd 1 1 1
+map_Kd #foil
+
+newmtl chocolate_label
+Kd 1 1 1
+map_Kd #chocolate_label

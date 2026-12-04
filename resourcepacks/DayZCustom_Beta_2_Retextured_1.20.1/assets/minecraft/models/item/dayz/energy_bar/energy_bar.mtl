@@ -1,0 +1,15 @@
+newmtl biscuit
+Kd 1 1 1
+map_Kd #biscuit
+
+newmtl crumb
+Kd 1 1 1
+map_Kd #crumb
+
+newmtl wrapper_blue
+Kd 1 1 1
+map_Kd #wrapper_blue
+
+newmtl energy_label
+Kd 1 1 1
+map_Kd #energy_label

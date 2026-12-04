@@ -1,0 +1,6 @@
+{
+  "parent": "minecraft:block/weston_extract/block_template_torch",
+  "textures": {
+    "torch": "minecraft:block/torch"
+  }
+}

@@ -1,0 +1,27 @@
+newmtl red
+Kd 1 1 1
+map_Kd #red
+
+newmtl dark
+Kd 1 1 1
+map_Kd #dark
+
+newmtl steel
+Kd 1 1 1
+map_Kd #steel
+
+newmtl ivory
+Kd 1 1 1
+map_Kd #ivory
+
+newmtl white
+Kd 1 1 1
+map_Kd #white
+
+newmtl navy_case
+Kd 1 1 1
+map_Kd #navy_case
+
+newmtl ecmo_screen
+Kd 1 1 1
+map_Kd #ecmo_screen

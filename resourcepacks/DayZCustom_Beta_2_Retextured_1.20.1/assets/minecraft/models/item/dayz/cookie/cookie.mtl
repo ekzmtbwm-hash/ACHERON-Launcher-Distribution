@@ -1,0 +1,11 @@
+newmtl choc
+Kd 1 1 1
+map_Kd #choc
+
+newmtl cookie_gold
+Kd 1 1 1
+map_Kd #cookie_gold
+
+newmtl cookie_edge
+Kd 1 1 1
+map_Kd #cookie_edge

@@ -1,0 +1,15 @@
+newmtl white
+Kd 1 1 1
+map_Kd #white
+
+newmtl navy
+Kd 1 1 1
+map_Kd #navy
+
+newmtl glass
+Kd 1 1 1
+map_Kd #glass
+
+newmtl vodka_label
+Kd 1 1 1
+map_Kd #vodka_label

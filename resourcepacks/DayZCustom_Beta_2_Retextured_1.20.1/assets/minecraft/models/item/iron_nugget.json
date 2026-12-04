@@ -1,0 +1,225 @@
+{
+  "parent": "minecraft:item/generated",
+  "textures": {
+    "layer0": "minecraft:item/iron_nugget"
+  },
+  "gui_light": "front",
+  "overrides": [
+    {
+      "predicate": {
+        "custom_model_data": 201
+      },
+      "model": "minecraft:item/dayz/custom/201"
+    },
+    {
+      "predicate": {
+        "custom_model_data": 202
+      },
+      "model": "minecraft:item/dayz/custom/202"
+    },
+    {
+      "predicate": {
+        "custom_model_data": 203
+      },
+      "model": "minecraft:item/dayz/custom/203"
+    },
+    {
+      "predicate": {
+        "custom_model_data": 204
+      },
+      "model": "minecraft:item/dayz/custom/204"
+    },
+    {
+      "predicate": {
+        "custom_model_data": 205
+      },
+      "model": "minecraft:item/dayz/custom/205"
+    },
+    {
+      "predicate": {
+        "custom_model_data": 206
+      },
+      "model": "minecraft:item/dayz/custom/206"
+    },
+    {
+      "predicate": {
+        "custom_model_data": 207
+      },
+      "model": "minecraft:item/dayz/custom/207"
+    },
+    {
+      "predicate": {
+        "custom_model_data": 208
+      },
+      "model": "minecraft:item/dayz/custom/208"
+    },
+    {
+      "predicate": {
+        "custom_model_data": 209
+      },
+      "model": "minecraft:item/dayz/custom/209"
+    },
+    {
+      "predicate": {
+        "custom_model_data": 210
+      },
+      "model": "minecraft:item/dayz/custom/210"
+    },
+    {
+      "predicate": {
+        "custom_model_data": 211
+      },
+      "model": "minecraft:item/dayz/custom/211"
+    },
+    {
+      "predicate": {
+        "custom_model_data": 212
+      },
+      "model": "minecraft:item/dayz/custom/212"
+    },
+    {
+      "predicate": {
+        "custom_model_data": 213
+      },
+      "model": "minecraft:item/dayz/custom/213"
+    },
+    {
+      "predicate": {
+        "custom_model_data": 214
+      },
+      "model": "minecraft:item/dayz/custom/214"
+    },
+    {
+      "predicate": {
+        "custom_model_data": 215
+      },
+      "model": "minecraft:item/dayz/custom/215"
+    },
+    {
+      "predicate": {
+        "custom_model_data": 216
+      },
+      "model": "minecraft:item/dayz/custom/216"
+    },
+    {
+      "predicate": {
+        "custom_model_data": 217
+      },
+      "model": "minecraft:item/dayz/custom/217"
+    },
+    {
+      "predicate": {
+        "custom_model_data": 218
+      },
+      "model": "minecraft:item/dayz/custom/218"
+    },
+    {
+      "predicate": {
+        "custom_model_data": 219
+      },
+      "model": "minecraft:item/dayz/custom/219"
+    },
+    {
+      "predicate": {
+        "custom_model_data": 220
+      },
+      "model": "minecraft:item/dayz/custom/220"
+    },
+    {
+      "predicate": {
+        "custom_model_data": 221
+      },
+      "model": "minecraft:item/dayz/custom/221"
+    },
+    {
+      "predicate": {
+        "custom_model_data": 222
+      },
+      "model": "minecraft:item/dayz/custom/222"
+    },
+    {
+      "predicate": {
+        "custom_model_data": 223
+      },
+      "model": "minecraft:item/dayz/custom/223"
+    },
+    {
+      "predicate": {
+        "custom_model_data": 224
+      },
+      "model": "minecraft:item/dayz/custom/224"
+    },
+    {
+      "predicate": {
+        "custom_model_data": 225
+      },
+      "model": "minecraft:item/dayz/custom/225"
+    },
+    {
+      "predicate": {
+        "custom_model_data": 226
+      },
+      "model": "minecraft:item/dayz/custom/226"
+    },
+    {
+      "predicate": {
+        "custom_model_data": 227
+      },
+      "model": "minecraft:item/dayz/custom/227"
+    },
+    {
+      "predicate": {
+        "custom_model_data": 228
+      },
+      "model": "minecraft:item/dayz/custom/228"
+    },
+    {
+      "predicate": {
+        "custom_model_data": 229
+      },
+      "model": "minecraft:item/dayz/custom/229"
+    },
+    {
+      "predicate": {
+        "custom_model_data": 230
+      },
+      "model": "minecraft:item/dayz/custom/230"
+    },
+    {
+      "predicate": {
+        "custom_model_data": 231
+      },
+      "model": "minecraft:item/dayz/custom/231"
+    },
+    {
+      "predicate": {
+        "custom_model_data": 232
+      },
+      "model": "minecraft:item/dayz/custom/232"
+    },
+    {
+      "predicate": {
+        "custom_model_data": 233
+      },
+      "model": "minecraft:item/dayz/custom/233"
+    },
+    {
+      "predicate": {
+        "custom_model_data": 234
+      },
+      "model": "minecraft:item/dayz/custom/234"
+    },
+    {
+      "predicate": {
+        "custom_model_data": 235
+      },
+      "model": "minecraft:item/dayz/custom/235"
+    },
+    {
+      "predicate": {
+        "custom_model_data": 236
+      },
+      "model": "minecraft:item/dayz/custom/vanilla_iron_nugget"
+    }
+  ]
+}

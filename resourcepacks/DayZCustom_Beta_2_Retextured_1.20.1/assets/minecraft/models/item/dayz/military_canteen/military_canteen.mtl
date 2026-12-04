@@ -1,0 +1,19 @@
+newmtl dark
+Kd 1 1 1
+map_Kd #dark
+
+newmtl canteen
+Kd 1 1 1
+map_Kd #canteen
+
+newmtl strap
+Kd 1 1 1
+map_Kd #strap
+
+newmtl capolive
+Kd 1 1 1
+map_Kd #capolive
+
+newmtl buckle
+Kd 1 1 1
+map_Kd #buckle

@@ -1,0 +1,7 @@
+{
+  "parent": "minecraft:item/handheld_rod",
+  "gui_light": "front",
+  "textures": {
+    "layer0": "minecraft:item/dayz/custom/vanilla_carrot_on_a_stick"
+  }
+}

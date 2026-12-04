@@ -1,0 +1,137 @@
+{
+  "loader": "forge:obj",
+  "model": "minecraft:models/item/dayz/granola_bar/granola_bar.obj",
+  "flip_v": false,
+  "automatic_culling": false,
+  "shade_quads": true,
+  "gui_light": "front",
+  "textures": {
+    "choc": "minecraft:item/dayz/granola_bar/choc",
+    "biscuit": "minecraft:item/dayz/granola_bar/biscuit",
+    "crumb": "minecraft:item/dayz/granola_bar/crumb",
+    "white_icing": "minecraft:item/dayz/granola_bar/white_icing",
+    "wrapper_red": "minecraft:item/dayz/granola_bar/wrapper_red",
+    "particle": "minecraft:item/dayz/invisible_food_particle"
+  },
+  "display": {
+    "gui": {
+      "rotation": [
+        22,
+        -20,
+        -57
+      ],
+      "translation": [
+        0.0475,
+        -0.02241,
+        0
+      ],
+      "scale": [
+        1.32255,
+        1.32255,
+        1.32255
+      ]
+    },
+    "ground": {
+      "rotation": [
+        -90,
+        0,
+        0
+      ],
+      "translation": [
+        0,
+        2,
+        0
+      ],
+      "scale": [
+        1.0,
+        1.0,
+        1.0
+      ]
+    },
+    "fixed": {
+      "rotation": [
+        0,
+        180,
+        0
+      ],
+      "translation": [
+        0,
+        0,
+        0
+      ],
+      "scale": [
+        1,
+        1,
+        1
+      ]
+    },
+    "firstperson_righthand": {
+      "rotation": [
+        0,
+        -25,
+        0
+      ],
+      "translation": [
+        0,
+        2,
+        0
+      ],
+      "scale": [
+        0.65,
+        0.65,
+        0.65
+      ]
+    },
+    "thirdperson_righthand": {
+      "rotation": [
+        0,
+        0,
+        0
+      ],
+      "translation": [
+        0,
+        2,
+        0
+      ],
+      "scale": [
+        1.0,
+        1.0,
+        1.0
+      ]
+    },
+    "firstperson_lefthand": {
+      "rotation": [
+        0,
+        25,
+        0
+      ],
+      "translation": [
+        0,
+        2,
+        0
+      ],
+      "scale": [
+        0.65,
+        0.65,
+        0.65
+      ]
+    },
+    "thirdperson_lefthand": {
+      "rotation": [
+        0,
+        0,
+        0
+      ],
+      "translation": [
+        0,
+        2,
+        0
+      ],
+      "scale": [
+        1.0,
+        1.0,
+        1.0
+      ]
+    }
+  }
+}

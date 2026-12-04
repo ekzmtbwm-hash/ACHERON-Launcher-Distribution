@@ -1,0 +1,15 @@
+newmtl leather
+Kd 1 1 1
+map_Kd #leather
+
+newmtl dark
+Kd 1 1 1
+map_Kd #dark
+
+newmtl wood
+Kd 1 1 1
+map_Kd #wood
+
+newmtl brass
+Kd 1 1 1
+map_Kd #brass

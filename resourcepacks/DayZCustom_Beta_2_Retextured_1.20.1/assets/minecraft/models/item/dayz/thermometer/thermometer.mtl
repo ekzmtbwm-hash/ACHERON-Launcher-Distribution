@@ -1,0 +1,19 @@
+newmtl blue
+Kd 1 1 1
+map_Kd #blue
+
+newmtl steel
+Kd 1 1 1
+map_Kd #steel
+
+newmtl ivory
+Kd 1 1 1
+map_Kd #ivory
+
+newmtl white
+Kd 1 1 1
+map_Kd #white
+
+newmtl temp_lcd
+Kd 1 1 1
+map_Kd #temp_lcd

@@ -1,0 +1,59 @@
+newmtl olive
+Kd 1 1 1
+map_Kd #olive
+
+newmtl olive_edge
+Kd 1 1 1
+map_Kd #olive_edge
+
+newmtl webbing
+Kd 1 1 1
+map_Kd #webbing
+
+newmtl thread
+Kd 1 1 1
+map_Kd #thread
+
+newmtl black
+Kd 1 1 1
+map_Kd #black
+
+newmtl handle
+Kd 1 1 1
+map_Kd #handle
+
+newmtl foam
+Kd 1 1 1
+map_Kd #foam
+
+newmtl darksteel
+Kd 1 1 1
+map_Kd #darksteel
+
+newmtl steel
+Kd 1 1 1
+map_Kd #steel
+
+newmtl brass
+Kd 1 1 1
+map_Kd #brass
+
+newmtl cloth
+Kd 1 1 1
+map_Kd #cloth
+
+newmtl cloth_light
+Kd 1 1 1
+map_Kd #cloth_light
+
+newmtl cloth_shadow
+Kd 1 1 1
+map_Kd #cloth_shadow
+
+newmtl oil
+Kd 1 1 1
+map_Kd #oil
+
+newmtl oil_light
+Kd 1 1 1
+map_Kd #oil_light

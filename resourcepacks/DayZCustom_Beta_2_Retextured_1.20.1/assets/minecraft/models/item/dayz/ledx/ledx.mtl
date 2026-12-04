@@ -1,0 +1,11 @@
+newmtl yellow
+Kd 1 1 1
+map_Kd #yellow
+
+newmtl ledx_dark
+Kd 1 1 1
+map_Kd #ledx_dark
+
+newmtl ledx_brand
+Kd 1 1 1
+map_Kd #ledx_brand

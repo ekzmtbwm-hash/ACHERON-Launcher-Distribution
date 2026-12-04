@@ -1,0 +1,31 @@
+newmtl blue
+Kd 1 1 1
+map_Kd #blue
+
+newmtl red
+Kd 1 1 1
+map_Kd #red
+
+newmtl steel
+Kd 1 1 1
+map_Kd #steel
+
+newmtl foil_silver
+Kd 1 1 1
+map_Kd #foil_silver
+
+newmtl tablet
+Kd 1 1 1
+map_Kd #tablet
+
+newmtl pill_yellow
+Kd 1 1 1
+map_Kd #pill_yellow
+
+newmtl bag
+Kd 1 1 1
+map_Kd #bag
+
+newmtl medical_bag
+Kd 1 1 1
+map_Kd #medical_bag

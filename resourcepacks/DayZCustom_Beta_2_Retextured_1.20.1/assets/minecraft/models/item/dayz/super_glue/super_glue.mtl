@@ -1,0 +1,15 @@
+newmtl dark
+Kd 1 1 1
+map_Kd #dark
+
+newmtl black
+Kd 1 1 1
+map_Kd #black
+
+newmtl paper
+Kd 1 1 1
+map_Kd #paper
+
+newmtl glue
+Kd 1 1 1
+map_Kd #glue

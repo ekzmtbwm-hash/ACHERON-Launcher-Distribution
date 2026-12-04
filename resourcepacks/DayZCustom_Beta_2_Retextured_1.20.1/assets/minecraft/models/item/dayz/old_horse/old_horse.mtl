@@ -1,0 +1,19 @@
+newmtl bronze
+Kd 1 1 1
+map_Kd #bronze
+
+newmtl patina
+Kd 1 1 1
+map_Kd #patina
+
+newmtl worn
+Kd 1 1 1
+map_Kd #worn
+
+newmtl dark
+Kd 1 1 1
+map_Kd #dark
+
+newmtl base
+Kd 1 1 1
+map_Kd #base

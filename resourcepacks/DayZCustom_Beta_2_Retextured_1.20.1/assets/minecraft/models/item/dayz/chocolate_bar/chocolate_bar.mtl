@@ -1,0 +1,15 @@
+newmtl choc
+Kd 1 1 1
+map_Kd #choc
+
+newmtl crumb
+Kd 1 1 1
+map_Kd #crumb
+
+newmtl wrapper_red
+Kd 1 1 1
+map_Kd #wrapper_red
+
+newmtl bar_label
+Kd 1 1 1
+map_Kd #bar_label

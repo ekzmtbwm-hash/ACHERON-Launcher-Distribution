@@ -1,0 +1,11 @@
+newmtl edge
+Kd 1 1 1
+map_Kd #edge
+
+newmtl card
+Kd 1 1 1
+map_Kd #card
+
+newmtl back
+Kd 1 1 1
+map_Kd #back

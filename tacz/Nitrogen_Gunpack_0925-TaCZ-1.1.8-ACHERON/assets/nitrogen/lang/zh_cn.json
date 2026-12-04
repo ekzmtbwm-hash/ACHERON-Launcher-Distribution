@@ -1,0 +1,14 @@
+{
+    "pack.nitrogen.name": "氮元素 枪械扩展包",
+    "pack.nitrogen.desc": "塞一些奇奇怪怪小玩意的枪包",
+    "nitrogen.gun.rsh_12.name": "RSh-12 大口径左轮手枪",
+    "nitrogen.gun.as_val.name": "AS-Val 特种突击步枪",
+    "nitrogen.gun.sr_2m.name": "SR-2M 微型冲锋枪",
+    "nitrogen.ammo.12.7x55.name": "§e12.7x55mm 步枪弹",
+    "nitrogen.ammo.9x21.name": "§a9x21mm 手枪弹",
+    "nitrogen.ammo.9x39.name": "§e9x39mm 亚音速步枪弹",
+
+    "nitrogen.gun.rsh_12.desc": "绝对的致命与便携，不过想驯服它可得花点力气。",
+    "nitrogen.gun.as_val.desc": "隐蔽又可靠，你不会想错过它在战场上的亮眼表现。",
+    "nitrogen.gun.sr_2m.desc": "高射速的火力倾泻，拿着它没人敢靠近你的房子。"
+  }

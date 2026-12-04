@@ -1,0 +1,7 @@
+newmtl dark
+Kd 1 1 1
+map_Kd #dark
+
+newmtl coffee
+Kd 1 1 1
+map_Kd #coffee

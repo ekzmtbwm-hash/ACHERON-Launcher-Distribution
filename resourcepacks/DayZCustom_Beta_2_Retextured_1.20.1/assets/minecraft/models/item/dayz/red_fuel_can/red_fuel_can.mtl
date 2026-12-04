@@ -1,0 +1,23 @@
+newmtl front
+Kd 1 1 1
+map_Kd #front
+
+newmtl back
+Kd 1 1 1
+map_Kd #back
+
+newmtl red
+Kd 1 1 1
+map_Kd #red
+
+newmtl edge
+Kd 1 1 1
+map_Kd #edge
+
+newmtl cap
+Kd 1 1 1
+map_Kd #cap
+
+newmtl capedge
+Kd 1 1 1
+map_Kd #capedge

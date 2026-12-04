@@ -1,0 +1,55 @@
+newmtl gunmetal
+Kd 1 1 1
+map_Kd #gunmetal
+
+newmtl silver
+Kd 1 1 1
+map_Kd #silver
+
+newmtl rubber
+Kd 1 1 1
+map_Kd #rubber
+
+newmtl bronz
+Kd 1 1 1
+map_Kd #bronz
+
+newmtl redvalve
+Kd 1 1 1
+map_Kd #redvalve
+
+newmtl black
+Kd 1 1 1
+map_Kd #black
+
+newmtl hazard
+Kd 1 1 1
+map_Kd #hazard
+
+newmtl brand
+Kd 1 1 1
+map_Kd #brand
+
+newmtl tanklabel
+Kd 1 1 1
+map_Kd #tanklabel
+
+newmtl smalllabel
+Kd 1 1 1
+map_Kd #smalllabel
+
+newmtl flame_white
+Kd 1 1 1
+map_Kd #flame_white
+
+newmtl flame_yellow
+Kd 1 1 1
+map_Kd #flame_yellow
+
+newmtl flame_magenta
+Kd 1 1 1
+map_Kd #flame_magenta
+
+newmtl flame_orange
+Kd 1 1 1
+map_Kd #flame_orange

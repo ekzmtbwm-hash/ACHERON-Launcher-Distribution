@@ -1,0 +1,19 @@
+newmtl black
+Kd 1 1 1
+map_Kd #black
+
+newmtl dark
+Kd 1 1 1
+map_Kd #dark
+
+newmtl steel
+Kd 1 1 1
+map_Kd #steel
+
+newmtl receiver
+Kd 1 1 1
+map_Kd #receiver
+
+newmtl rimsteel
+Kd 1 1 1
+map_Kd #rimsteel

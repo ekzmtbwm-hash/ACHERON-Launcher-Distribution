@@ -1,0 +1,15 @@
+newmtl pork_brown
+Kd 1 1 1
+map_Kd #pork_brown
+
+newmtl pork_edge
+Kd 1 1 1
+map_Kd #pork_edge
+
+newmtl pork_fat
+Kd 1 1 1
+map_Kd #pork_fat
+
+newmtl bone_cut
+Kd 1 1 1
+map_Kd #bone_cut

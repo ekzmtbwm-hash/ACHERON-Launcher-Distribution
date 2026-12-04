@@ -1,0 +1,15 @@
+newmtl choc
+Kd 1 1 1
+map_Kd #choc
+
+newmtl biscuit
+Kd 1 1 1
+map_Kd #biscuit
+
+newmtl crumb
+Kd 1 1 1
+map_Kd #crumb
+
+newmtl cookie_pack
+Kd 1 1 1
+map_Kd #cookie_pack

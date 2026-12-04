@@ -1,0 +1,23 @@
+newmtl olive
+Kd 1 1 1
+map_Kd #olive
+
+newmtl lid
+Kd 1 1 1
+map_Kd #lid
+
+newmtl rim
+Kd 1 1 1
+map_Kd #rim
+
+newmtl dark
+Kd 1 1 1
+map_Kd #dark
+
+newmtl rib
+Kd 1 1 1
+map_Kd #rib
+
+newmtl label
+Kd 1 1 1
+map_Kd #label

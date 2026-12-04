@@ -1,0 +1,214 @@
+{
+  "loader": "forge:separate_transforms",
+  "gui_light": "front",
+  "textures": {
+    "particle": "minecraft:item/dayz/repair_kit_premium/olive"
+  },
+  "base": {
+    "loader": "forge:obj",
+    "model": "minecraft:models/item/dayz/repair_kit_premium/repair_kit_premium.obj",
+    "flip_v": false,
+    "automatic_culling": false,
+    "shade_quads": true,
+    "gui_light": "front",
+    "textures": {
+      "olive": "minecraft:item/dayz/repair_kit_premium/olive",
+      "webbing": "minecraft:item/dayz/repair_kit_premium/webbing",
+      "thread": "minecraft:item/dayz/repair_kit_premium/thread",
+      "black": "minecraft:item/dayz/repair_kit_premium/black",
+      "handle": "minecraft:item/dayz/repair_kit_premium/handle",
+      "foam": "minecraft:item/dayz/repair_kit_premium/foam",
+      "darksteel": "minecraft:item/dayz/repair_kit_premium/darksteel",
+      "steel": "minecraft:item/dayz/repair_kit_premium/steel",
+      "chrome": "minecraft:item/dayz/repair_kit_premium/chrome",
+      "brass": "minecraft:item/dayz/repair_kit_premium/brass",
+      "cloth": "minecraft:item/dayz/repair_kit_premium/cloth",
+      "cloth_light": "minecraft:item/dayz/repair_kit_premium/cloth_light",
+      "cloth_shadow": "minecraft:item/dayz/repair_kit_premium/cloth_shadow",
+      "wood": "minecraft:item/dayz/repair_kit_premium/wood",
+      "red": "minecraft:item/dayz/repair_kit_premium/red",
+      "redlight": "minecraft:item/dayz/repair_kit_premium/redlight",
+      "oil": "minecraft:item/dayz/repair_kit_premium/oil",
+      "latch_olive": "minecraft:item/dayz/repair_kit_premium/latch_olive",
+      "rim_steel": "minecraft:item/dayz/repair_kit_premium/rim_steel",
+      "particle": "minecraft:item/dayz/repair_kit_premium/olive"
+    },
+    "display": {
+      "gui": {
+        "rotation": [
+          26,
+          -10,
+          0
+        ],
+        "translation": [
+          0,
+          0,
+          0
+        ],
+        "scale": [
+          1,
+          1,
+          1
+        ]
+      },
+      "ground": {
+        "rotation": [
+          0,
+          0,
+          0
+        ],
+        "translation": [
+          0,
+          2,
+          0
+        ],
+        "scale": [
+          0.48,
+          0.48,
+          0.48
+        ]
+      },
+      "fixed": {
+        "rotation": [
+          0,
+          180,
+          0
+        ],
+        "translation": [
+          0,
+          0,
+          0
+        ],
+        "scale": [
+          1,
+          1,
+          1
+        ]
+      },
+      "firstperson_righthand": {
+        "rotation": [
+          0,
+          -25,
+          0
+        ],
+        "translation": [
+          0,
+          2,
+          0
+        ],
+        "scale": [
+          0.65,
+          0.65,
+          0.65
+        ]
+      },
+      "thirdperson_righthand": {
+        "rotation": [
+          0,
+          0,
+          0
+        ],
+        "translation": [
+          0,
+          2,
+          0
+        ],
+        "scale": [
+          0.5,
+          0.5,
+          0.5
+        ]
+      },
+      "firstperson_lefthand": {
+        "rotation": [
+          0,
+          25,
+          0
+        ],
+        "translation": [
+          0,
+          2,
+          0
+        ],
+        "scale": [
+          0.65,
+          0.65,
+          0.65
+        ]
+      },
+      "thirdperson_lefthand": {
+        "rotation": [
+          0,
+          0,
+          0
+        ],
+        "translation": [
+          0,
+          2,
+          0
+        ],
+        "scale": [
+          0.5,
+          0.5,
+          0.5
+        ]
+      }
+    }
+  },
+  "perspectives": {
+    "gui": {
+      "gui_light": "front",
+      "ambientocclusion": false,
+      "render_type": "minecraft:cutout",
+      "textures": {
+        "icon": "minecraft:item/dayz/repair_kit_premium/gui",
+        "particle": "minecraft:item/dayz/repair_kit_premium/gui"
+      },
+      "elements": [
+        {
+          "from": [
+            0,
+            0,
+            8
+          ],
+          "to": [
+            16,
+            16,
+            8
+          ],
+          "shade": false,
+          "faces": {
+            "south": {
+              "uv": [
+                0,
+                0,
+                16,
+                16
+              ],
+              "texture": "#icon"
+            }
+          }
+        }
+      ],
+      "display": {
+        "gui": {
+          "rotation": [
+            0,
+            0,
+            0
+          ],
+          "translation": [
+            0,
+            0,
+            0
+          ],
+          "scale": [
+            1,
+            1,
+            1
+          ]
+        }
+      }
+    }
+  }
+}

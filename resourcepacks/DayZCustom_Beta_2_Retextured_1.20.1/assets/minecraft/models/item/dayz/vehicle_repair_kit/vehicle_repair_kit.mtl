@@ -1,0 +1,43 @@
+newmtl front
+Kd 1 1 1
+map_Kd #front
+
+newmtl body
+Kd 1 1 1
+map_Kd #body
+
+newmtl lid
+Kd 1 1 1
+map_Kd #lid
+
+newmtl dark
+Kd 1 1 1
+map_Kd #dark
+
+newmtl metal
+Kd 1 1 1
+map_Kd #metal
+
+newmtl worn
+Kd 1 1 1
+map_Kd #worn
+
+newmtl grip
+Kd 1 1 1
+map_Kd #grip
+
+newmtl lid_band
+Kd 1 1 1
+map_Kd #lid_band
+
+newmtl lid_end
+Kd 1 1 1
+map_Kd #lid_end
+
+newmtl base_trim
+Kd 1 1 1
+map_Kd #base_trim
+
+newmtl back
+Kd 1 1 1
+map_Kd #back

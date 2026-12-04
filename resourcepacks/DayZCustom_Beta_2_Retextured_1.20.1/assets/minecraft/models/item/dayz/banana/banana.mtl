@@ -1,0 +1,15 @@
+newmtl stem
+Kd 1 1 1
+map_Kd #stem
+
+newmtl banana
+Kd 1 1 1
+map_Kd #banana
+
+newmtl cream
+Kd 1 1 1
+map_Kd #cream
+
+newmtl banana_inner
+Kd 1 1 1
+map_Kd #banana_inner

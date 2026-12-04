@@ -1,0 +1,4 @@
+{
+  "parent": "minecraft:item/dayz/diamond_security_case/case",
+  "gui_light": "front"
+}

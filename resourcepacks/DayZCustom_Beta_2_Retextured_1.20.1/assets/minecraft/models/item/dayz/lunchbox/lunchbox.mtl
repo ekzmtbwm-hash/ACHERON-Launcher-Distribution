@@ -1,0 +1,23 @@
+newmtl foil
+Kd 1 1 1
+map_Kd #foil
+
+newmtl meat
+Kd 1 1 1
+map_Kd #meat
+
+newmtl tray
+Kd 1 1 1
+map_Kd #tray
+
+newmtl rice
+Kd 1 1 1
+map_Kd #rice
+
+newmtl beans
+Kd 1 1 1
+map_Kd #beans
+
+newmtl peas
+Kd 1 1 1
+map_Kd #peas

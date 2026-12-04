@@ -1,0 +1,171 @@
+{
+  "loader": "forge:composite",
+  "gui_light": "front",
+  "textures": {
+    "particle": "minecraft:item/dayz/contaminated_water_bottle/bottle_cap"
+  },
+  "display": {
+    "gui": {
+      "rotation": [
+        10,
+        -18,
+        0
+      ],
+      "translation": [
+        4.140009383318593e-16,
+        -0.054285348614412594,
+        0
+      ],
+      "scale": [
+        1.2,
+        1.2,
+        1.2
+      ]
+    },
+    "ground": {
+      "rotation": [
+        -90,
+        0,
+        0
+      ],
+      "translation": [
+        0,
+        2,
+        0
+      ],
+      "scale": [
+        0.5,
+        0.5,
+        0.5
+      ]
+    },
+    "fixed": {
+      "rotation": [
+        0,
+        180,
+        0
+      ],
+      "translation": [
+        0,
+        0,
+        0
+      ],
+      "scale": [
+        1,
+        1,
+        1
+      ]
+    },
+    "firstperson_righthand": {
+      "rotation": [
+        0,
+        -25,
+        0
+      ],
+      "translation": [
+        0,
+        2,
+        0
+      ],
+      "scale": [
+        0.65,
+        0.65,
+        0.65
+      ]
+    },
+    "thirdperson_righthand": {
+      "rotation": [
+        0,
+        0,
+        0
+      ],
+      "translation": [
+        0,
+        2,
+        0
+      ],
+      "scale": [
+        0.5,
+        0.5,
+        0.5
+      ]
+    },
+    "firstperson_lefthand": {
+      "rotation": [
+        0,
+        25,
+        0
+      ],
+      "translation": [
+        0,
+        2,
+        0
+      ],
+      "scale": [
+        0.65,
+        0.65,
+        0.65
+      ]
+    },
+    "thirdperson_lefthand": {
+      "rotation": [
+        0,
+        0,
+        0
+      ],
+      "translation": [
+        0,
+        2,
+        0
+      ],
+      "scale": [
+        0.5,
+        0.5,
+        0.5
+      ]
+    }
+  },
+  "children": {
+    "cap": {
+      "loader": "forge:obj",
+      "gui_light": "front",
+      "model": "minecraft:models/item/dayz/contaminated_water_bottle/contaminated_water_bottle_cap.obj",
+      "flip_v": false,
+      "automatic_culling": false,
+      "shade_quads": true,
+      "render_type": "minecraft:solid",
+      "textures": {
+        "bottle_cap": "minecraft:item/dayz/contaminated_water_bottle/bottle_cap"
+      }
+    },
+    "water": {
+      "loader": "forge:obj",
+      "gui_light": "front",
+      "model": "minecraft:models/item/dayz/contaminated_water_bottle/contaminated_water_bottle_water.obj",
+      "flip_v": false,
+      "automatic_culling": false,
+      "shade_quads": true,
+      "render_type": "minecraft:solid",
+      "textures": {
+        "water": "minecraft:item/dayz/contaminated_water_bottle/water"
+      }
+    },
+    "shell": {
+      "loader": "forge:obj",
+      "gui_light": "front",
+      "model": "minecraft:models/item/dayz/contaminated_water_bottle/contaminated_water_bottle_shell.obj",
+      "flip_v": false,
+      "automatic_culling": false,
+      "shade_quads": true,
+      "render_type": "minecraft:translucent",
+      "textures": {
+        "pet": "minecraft:item/dayz/contaminated_water_bottle/pet"
+      }
+    }
+  },
+  "item_render_order": [
+    "cap",
+    "water",
+    "shell"
+  ]
+}

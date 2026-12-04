@@ -1,0 +1,11 @@
+newmtl dark
+Kd 1 1 1
+map_Kd #dark
+
+newmtl champagne
+Kd 1 1 1
+map_Kd #champagne
+
+newmtl champagne_label
+Kd 1 1 1
+map_Kd #champagne_label

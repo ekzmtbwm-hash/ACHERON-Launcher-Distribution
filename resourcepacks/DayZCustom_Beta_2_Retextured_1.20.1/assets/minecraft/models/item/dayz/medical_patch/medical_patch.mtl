@@ -1,0 +1,7 @@
+newmtl linen
+Kd 1 1 1
+map_Kd #linen
+
+newmtl olive
+Kd 1 1 1
+map_Kd #olive

@@ -1,0 +1,33 @@
+{
+  "parent": "minecraft:item/handheld_rod",
+  "gui_light": "front",
+  "textures": {
+    "layer0": "minecraft:item/dayz/custom/vanilla_carrot_on_a_stick"
+  },
+  "overrides": [
+    {
+      "predicate": {
+        "custom_model_data": 1
+      },
+      "model": "minecraft:item/dayz/custom/water_1"
+    },
+    {
+      "predicate": {
+        "custom_model_data": 2
+      },
+      "model": "minecraft:item/dayz/custom/water_2"
+    },
+    {
+      "predicate": {
+        "custom_model_data": 3
+      },
+      "model": "minecraft:item/dayz/custom/water_3"
+    },
+    {
+      "predicate": {
+        "custom_model_data": 4
+      },
+      "model": "minecraft:item/dayz/custom/vanilla_carrot_on_a_stick"
+    }
+  ]
+}

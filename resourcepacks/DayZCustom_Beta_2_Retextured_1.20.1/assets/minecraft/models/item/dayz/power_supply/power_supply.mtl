@@ -1,0 +1,23 @@
+newmtl red
+Kd 1 1 1
+map_Kd #red
+
+newmtl dark
+Kd 1 1 1
+map_Kd #dark
+
+newmtl steel
+Kd 1 1 1
+map_Kd #steel
+
+newmtl ink
+Kd 1 1 1
+map_Kd #ink
+
+newmtl yellow
+Kd 1 1 1
+map_Kd #yellow
+
+newmtl chrome
+Kd 1 1 1
+map_Kd #chrome

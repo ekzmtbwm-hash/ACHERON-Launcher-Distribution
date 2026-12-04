@@ -1,0 +1,19 @@
+newmtl steel
+Kd 1 1 1
+map_Kd #steel
+
+newmtl dark
+Kd 1 1 1
+map_Kd #dark
+
+newmtl rust
+Kd 1 1 1
+map_Kd #rust
+
+newmtl copper
+Kd 1 1 1
+map_Kd #copper
+
+newmtl shaft
+Kd 1 1 1
+map_Kd #shaft

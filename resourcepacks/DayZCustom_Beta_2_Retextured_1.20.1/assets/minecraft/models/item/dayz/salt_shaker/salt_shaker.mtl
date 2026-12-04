@@ -1,0 +1,15 @@
+newmtl steel
+Kd 1 1 1
+map_Kd #steel
+
+newmtl ivory
+Kd 1 1 1
+map_Kd #ivory
+
+newmtl white
+Kd 1 1 1
+map_Kd #white
+
+newmtl salt_label
+Kd 1 1 1
+map_Kd #salt_label

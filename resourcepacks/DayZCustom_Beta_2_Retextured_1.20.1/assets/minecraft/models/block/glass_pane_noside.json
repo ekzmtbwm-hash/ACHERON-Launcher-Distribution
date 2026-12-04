@@ -1,0 +1,6 @@
+{
+  "parent": "minecraft:block/weston_extract/block_template_glass_pane_noside",
+  "textures": {
+    "pane": "minecraft:block/glass"
+  }
+}
