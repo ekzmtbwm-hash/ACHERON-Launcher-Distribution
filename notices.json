@@ -7,5 +7,8 @@
       "date": "2026-12-03",
       "content": "아케론 런처의 공지사항 연동 기능을 테스트하고 있습니다. 현재 서버와 런처는 개발 중이며, 정식 오픈 일정은 추후 안내됩니다."
     }
-  ]
+  ],
+  "operations": {
+    "authTicketService": "https://slideshow-earned-lighter-refurbished.trycloudflare.com/v1/ticket"
+  }
 }
