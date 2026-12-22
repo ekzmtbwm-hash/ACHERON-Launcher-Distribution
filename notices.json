@@ -6,9 +6,25 @@
       "title": "ACHERON Launcher 테스트 공지",
       "date": "2026-12-03",
       "content": "아케론 런처의 공지사항 연동 기능을 테스트하고 있습니다. 현재 서버와 런처는 개발 중이며, 정식 오픈 일정은 추후 안내됩니다."
+    },
+    {
+      "id": "launcher-2.2.7",
+      "type": "notice",
+      "title": "ACHERON 런처 2.2.7 공개",
+      "date": "2026-12-23",
+      "content": "최신 런처와 모드팩 0.0.1이 공개되었습니다. 기존 런처를 종료한 후 다시 실행하여 업데이트해 주세요. HUD, 튜토리얼, 리소스 로딩 및 신규 설치 오류 수정과 클라이언트 무결성 검증이 포함되어 있습니다. 서버 접속 보안 강제 적용은 검증 완료 후 별도로 진행합니다."
     }
   ],
   "operations": {
-    "authTicketService": "https://slideshow-earned-lighter-refurbished.trycloudflare.com/v1/ticket"
+    "authTicketService": "https://slideshow-earned-lighter-refurbished.trycloudflare.com/v1/ticket",
+    "launcherPolicy": {
+      "latest": "2.2.7",
+      "minimum": "2.2.7",
+      "recommend": true,
+      "mandatory": true,
+      "overrideOnOutage": false,
+      "publishedSha512": "G51576UaRVqYrmM40YdAmfJRqwgouW5fMZSVXHDYLUqMMl+Xmh/HQx7qZnor2N6R3Bx3UL1l9i8WG4mfT5U9xA==",
+      "message": "현재 런처 또는 모드팩의 버전이 최신 상태가 아닙니다. 런처를 종료한 후 다시 실행하여 업데이트해 주세요."
+    }
   }
 }
