@@ -5,7 +5,7 @@
       "id": "acheron",
       "name": "ACHERON",
       "icon": "assets/images/SealCircle.png",
-      "version": "0.0.1",
+      "version": "0.0.2",
       "description": "아케론 생존 전장",
       "address": "woody-franco.tun.ply.gg",
       "minecraftVersion": "1.20.1",
@@ -111609,6 +111609,40 @@
             "MD5": "5fb384f7a4490842f3df34e96bc090ad",
             "SHA256": "abc925e5728354585ab3a1cc46cb74e9f0c0e365ae3dd8abc01121d1a014547f",
             "url": "https://github.com/ekzmtbwm-hash/ACHERON-Launcher-Distribution/releases/download/v0.1.0-beta-client-assets/gucci_vuitton_attachment-Korean.zip"
+          }
+        },
+        {
+          "id": "mods/Axiom-6.1.5-Forge-1.20.1-alpha8.jar",
+          "name": "Axiom-6.1.5-Forge-1.20.1-alpha8.jar",
+          "type": "File",
+          "required": {
+            "value": true,
+            "def": true
+          },
+          "artifact": {
+            "path": "mods/Axiom-6.1.5-Forge-1.20.1-alpha8.jar",
+            "instanceMod": true,
+            "size": 50187286,
+            "MD5": "ab66e36f38f223892b2a3050b3d84f40",
+            "SHA256": "12afbb4f50d5c520d576c00503e69df4adff6509292043a198051db768d38b23",
+            "url": "https://github.com/ekzmtbwm-hash/ACHERON-Launcher-Distribution/releases/download/v0.1.0-beta-client-assets/Axiom-6.1.5-Forge-1.20.1-alpha8.jar"
+          }
+        },
+        {
+          "id": "mods/fabric-api-0.92.6+1.11.15+1.20.1.jar",
+          "name": "fabric-api-0.92.6+1.11.15+1.20.1.jar",
+          "type": "File",
+          "required": {
+            "value": true,
+            "def": true
+          },
+          "artifact": {
+            "path": "mods/fabric-api-0.92.6+1.11.15+1.20.1.jar",
+            "instanceMod": true,
+            "size": 3065833,
+            "MD5": "4b082085c320a42dcbbdde6410181a62",
+            "SHA256": "3dd3f93c31122d928297220601f521e6a8a20356bafc7819bf4ddce4c2bb085d",
+            "url": "https://github.com/ekzmtbwm-hash/ACHERON-Launcher-Distribution/releases/download/v0.1.0-beta-client-assets/fabric-api-0.92.6%2B1.11.15%2B1.20.1.jar"
           }
         }
       ],
