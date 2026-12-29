@@ -2,6 +2,13 @@
   "version": 1,
   "notices": [
     {
+      "id": "launcher-2.2.8",
+      "type": "notice",
+      "title": "ACHERON 런처 2.2.8 공개",
+      "date": "2026-12-29",
+      "content": "Minecraft 실행 매니페스트 오인 오류를 수정했습니다. 런처를 다시 실행하여 업데이트해 주세요."
+    },
+    {
       "type": "notice",
       "title": "ACHERON Launcher 테스트 공지",
       "date": "2026-12-03",
@@ -18,12 +25,12 @@
   "operations": {
     "authTicketService": "https://slideshow-earned-lighter-refurbished.trycloudflare.com/v1/ticket",
     "launcherPolicy": {
-      "latest": "2.2.7",
-      "minimum": "2.2.7",
+      "latest": "2.2.8",
+      "minimum": "2.2.8",
       "recommend": true,
       "mandatory": true,
       "overrideOnOutage": false,
-      "publishedSha512": "G51576UaRVqYrmM40YdAmfJRqwgouW5fMZSVXHDYLUqMMl+Xmh/HQx7qZnor2N6R3Bx3UL1l9i8WG4mfT5U9xA==",
+      "publishedSha512": "PAz8CxOjihQWyoxQKrz7/msTHKJ5OysQcgYO7WFum7QSKAo2IJ/sDsJhHPi0qny8KMcxRh5P/ywGw1uFKk6cYg==",
       "message": "현재 런처 또는 모드팩의 버전이 최신 상태가 아닙니다. 런처를 종료한 후 다시 실행하여 업데이트해 주세요."
     }
   }
