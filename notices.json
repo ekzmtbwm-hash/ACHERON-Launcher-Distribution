@@ -2,6 +2,13 @@
   "version": 1,
   "notices": [
     {
+      "id": "launcher-2.2.9",
+      "type": "notice",
+      "title": "ACHERON 런처 2.2.9 공개",
+      "date": "2026-12-30",
+      "content": "런처와 Windows 바로가기의 은색 ACHERON 아이콘을 복구했습니다. 런처를 다시 열고 설치 및 재시작을 눌러 주세요."
+    },
+    {
       "id": "launcher-2.2.8",
       "type": "notice",
       "title": "ACHERON 런처 2.2.8 공개",
@@ -25,12 +32,12 @@
   "operations": {
     "authTicketService": "https://especially-dimensions-awareness-downtown.trycloudflare.com/v1/ticket",
     "launcherPolicy": {
-      "latest": "2.2.8",
+      "latest": "2.2.9",
       "minimum": "2.2.8",
       "recommend": true,
       "mandatory": true,
       "overrideOnOutage": false,
-      "publishedSha512": "PAz8CxOjihQWyoxQKrz7/msTHKJ5OysQcgYO7WFum7QSKAo2IJ/sDsJhHPi0qny8KMcxRh5P/ywGw1uFKk6cYg==",
+      "publishedSha512": "VnCwDC2bZzH6SPocBx+zOkURL2WwG75aTvFDDzWjOZlGrc1nUqMRBDdTKN5g57atyrEOcxhHZoutFcIDLNPYxg==",
       "message": "현재 런처 또는 모드팩의 버전이 최신 상태가 아닙니다. 런처를 종료한 후 다시 실행하여 업데이트해 주세요."
     }
   }
