@@ -30,7 +30,7 @@
     }
   ],
   "operations": {
-    "authTicketService": "https://mind-honey-portions-euros.trycloudflare.com/v1/ticket",
+    "authTicketService": "https://backgrounds-lindsay-critical-tales.trycloudflare.com/v1/ticket",
     "launcherPolicy": {
       "latest": "2.2.9",
       "minimum": "2.2.8",
